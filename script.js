@@ -37,7 +37,7 @@ function createQuoteMailto(form) {
   const values = new FormData(form);
   const value = (name) => String(values.get(name) || '').trim();
   const body = [
-    'Pureflow Grease Services — Quote Request', '',
+    'Pure Flow — Quote Request', '',
     'Name: ' + value('name'), 'Business: ' + value('business'),
     'Phone: ' + value('phone'), 'Email: ' + value('email'),
     'Service address: ' + value('address'), 'Service: ' + value('service'), '',
@@ -81,7 +81,7 @@ if (typeof L !== 'undefined') {
   }).addTo(serviceMap);
   L.circleMarker([41.4993, -81.6944], {
     radius: 6, color: '#ffffff', weight: 3, fillColor: '#0077b8', fillOpacity: 1
-  }).addTo(serviceMap).bindPopup('Pureflow service area · Cleveland, Ohio');
+  }).addTo(serviceMap).bindPopup('Pure Flow service area · Cleveland, Ohio');
   document.querySelector('.map-fallback')?.remove();
 }
 
