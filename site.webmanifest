@@ -1,10 +1,10 @@
 {
   "name": "Pureflow Grease Services LLC",
   "short_name": "Pureflow Grease",
-  "description": "Certified grease trap and interceptor cleaning for commercial kitchens across Metro Cleveland.",
+  "description": "Ventilation, full kitchen, and grease trap cleaning for commercial kitchens across Metro Cleveland.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
-  "icons": [{ "src": "/images/pureflow.jpg", "sizes": "623x623", "type": "image/jpeg", "purpose": "any" }]
+  "background_color": "#05263b",
+  "theme_color": "#05263b",
+  "icons": [{ "src": "/images/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }
